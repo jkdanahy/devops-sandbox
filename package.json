@@ -21,7 +21,12 @@
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "docker:build": "docker build -t tasks-api:local .",
+    "docker:run": "docker run --rm -p 3000:3000 --env-file .env tasks-api:local",
+    "docker:up": "docker compose up --build -d",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f"
   },
   "dependencies": {
     "express": "^5.3.0",
@@ -42,5 +47,8 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
   }
 }

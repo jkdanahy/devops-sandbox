@@ -14,6 +14,16 @@ services:
       interval: 5s
       timeout: 5s
       retries: 5
-
+  api:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql://devuser:devpassword@postgres:5432/tasks
+    depends_on:
+      postgres:
+        condition: service_healthy
 volumes:
   postgres_data:
