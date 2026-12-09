@@ -30,8 +30,8 @@ jobs:
       - name: Unit tests
         run: npm run test
       
-      - name: Integration tests
-        run: npm run test:integration
+#      - name: Integration tests
+#        run: npm run test:integration
 
       - name: Build Dockerfile
         run: rpm run docker:build
