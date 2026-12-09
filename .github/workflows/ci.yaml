@@ -20,5 +20,14 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Lint application
+        run: npm run lint
+
       - name: Build application
         run: npm run build
+      
+      - name: Unit tests
+        run: npm run test
+      
+      - name: Integration tests
+        run: nrpm run test:integration
