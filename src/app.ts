@@ -4,7 +4,7 @@ import { errorHandler, notFoundHandler } from './errors.js';
 import { logger } from './logger.js';
 import { tasksRouter } from './tasks/routes.js';
 
-// Builds the Express app without listening on a port, so tests can drive it directly.
+// Builds the Express app without listening on a port, so tests can drive it directly!
 export function createApp(db: Db): express.Express {
   const app = express();
   app.disable('x-powered-by');
