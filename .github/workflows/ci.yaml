@@ -34,4 +34,4 @@ jobs:
 #        run: npm run test:integration
 
       - name: Build Dockerfile
-        run: rpm run docker:build
+        run: npm run docker:build
